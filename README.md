@@ -47,8 +47,6 @@
 
 [![FTB Presents SkyFactory 2.5 - русский перевод · кадр 7](./07-last.png)](./07-last.png)
 
-[![FTB Presents SkyFactory 2.5 - русский перевод · кадр 8](./08-nei.png)](./08-nei.png)
-
 [![FTB Presents SkyFactory 2.5 - русский перевод · кадр 9](./09-tooltip15.png)](./09-tooltip15.png)
 
 [![FTB Presents SkyFactory 2.5 - русский перевод · кадр 10](./10-gallery-infused-obsidian.png)](./10-gallery-infused-obsidian.png)
